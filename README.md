@@ -240,5 +240,5 @@ Contributions, feature suggestions, and bug reports are warmly welcome!
 - Open an Issue or Pull Request on [GitHub Issues](https://github.com/SudiptaSanki/Toystaller-LinkedIn/issues).
 
 <!-- autobot:start -->
-<!-- s:982d9ec0 t:2026-12-01T07:11:29.056Z a:feature planning b:7597 -->
+<!-- s:9cbdd502 t:2026-12-01T07:11:40.081Z a:refactored module b:6095 -->
 <!-- autobot:end -->
