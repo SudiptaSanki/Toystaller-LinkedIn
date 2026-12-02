@@ -240,5 +240,5 @@ Contributions, feature suggestions, and bug reports are warmly welcome!
 - Open an Issue or Pull Request on [GitHub Issues](https://github.com/SudiptaSanki/Toystaller-LinkedIn/issues).
 
 <!-- autobot:start -->
-<!-- s:bbedda7b t:2026-12-02T12:22:48.682Z a:improved error handling b:205 -->
+<!-- s:d484ceec t:2026-12-02T12:23:00.063Z a:fixed edge case b:5774 -->
 <!-- autobot:end -->
