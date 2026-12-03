@@ -240,5 +240,5 @@ Contributions, feature suggestions, and bug reports are warmly welcome!
 - Open an Issue or Pull Request on [GitHub Issues](https://github.com/SudiptaSanki/Toystaller-LinkedIn/issues).
 
 <!-- autobot:start -->
-<!-- s:02a8691d t:2026-12-03T18:23:54.779Z a:feature planning b:2115 -->
+<!-- s:0853d05b t:2026-12-03T18:23:59.569Z a:enhanced logging b:117 -->
 <!-- autobot:end -->
